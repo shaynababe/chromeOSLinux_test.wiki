@@ -1,6 +1,6 @@
 Welcome to the chromeOSLinux_test wiki!
 ## General info
-This page will explain how to build your own Chrome OS kernel and kernel modules. We are especially interested in the kernel modules as we can't use a different kernel with crouton.  
+This page will explain how to build your own Chrome OS kernel and kernel modules. We are especially interested in the kernel modules as we can't use a different kernel with chromeOSlinux.  
 When you build your own kernel modules, you are also able to build the kernel, so it could be of use for chrubuntu users. 
 
 In latest versions of Chrome OS, Google uses Git version as part of the kernel name (what used to be a simple `3.18.0` version is now `3.18.0-00000-xxxxxxxx`). Since kernel modules are compiled against a specific kernel version, it leaves no choice but to recompile the modules against each version of the OS's kernel every OS update.
